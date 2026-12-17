@@ -1,0 +1,21 @@
+import math
+from math import sqrt
+
+trigger=False
+i=0
+while not trigger:
+    i=i+1
+    div_count=0
+    triangle_num=0
+    for x in range(0, i+1):
+        triangle_num+=x
+    for y in range(1, int(round(sqrt(triangle_num)))+1):
+        if triangle_num%y==0:
+            if y*y==triangle_num:
+                div_count+=1
+            else:
+                div_count+=2
+    print(triangle_num)
+    if div_count>=500:
+        print(triangle_num)
+        break
